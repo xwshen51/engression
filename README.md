@@ -140,6 +140,10 @@ plot(Xtest[,1], Ysample, xlab="Variable 1", ylab="Sample from engression model")
 ```
 
 
+## Use of AI assistance
+Since version 1.0.0, Claude (Anthropic) has been used to assist with code implementation of the Python package. All changes were reviewed by the author, who takes full responsibility for the package.
+
+
 ## Contact information
 If you meet any problems with the code, please submit an issue or contact [Xinwei Shen](mailto:xwshen@uw.edu).
 

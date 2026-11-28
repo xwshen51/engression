@@ -90,6 +90,10 @@ Remarks on fitting a GEM:
 * `classification=True` is obsolete and gives a warning. It is a different model, in which the network outputs class probabilities; for a categorical response, use `data_type="multiclass"` instead.
 
 
+## Use of AI assistance
+Since version 1.0.0, Claude (Anthropic) has been used to assist with code implementation of the Python package. All changes were reviewed by the author, who takes full responsibility for the package.
+
+
 ## Contact information
 If you meet any problems with the code, please submit an issue or contact [Xinwei Shen](mailto:xwshen@uw.edu).
 
